@@ -1,0 +1,53 @@
+{
+  "name": "pi-agent-trace",
+  "version": "0.1.0",
+  "description": "Pi extension that saves complete JSON LLM request and response traces as JSONL",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.ts",
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fmagent-project/pi-agent-trace.git"
+  },
+  "homepage": "https://github.com/fmagent-project/pi-agent-trace#readme",
+  "bugs": {
+    "url": "https://github.com/fmagent-project/pi-agent-trace/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-agent",
+    "trace",
+    "jsonl",
+    "llm",
+    "FM-Agent"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.83.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.83.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
